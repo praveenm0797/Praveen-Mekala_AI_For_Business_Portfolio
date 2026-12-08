@@ -16,9 +16,10 @@ Throughout the *Applied AI Solutions for Business and Technology* course, I deve
 * **Engineering Rigor:** Evaluating model reliability beyond raw accuracy and documenting end-to-end machine learning workflows clearly.<br>
 
 ### Preparing for Real-World Machine Learning Tasks
-The practical experience gained across these projects prepares me to solve complex business and infrastructure problems using data-driven methods applying classification to fraud detection and cybersecurity, dimensionality reduction to high-dimensional datasets, neural networks to predictive analytics, and NLP to automated text and feedback analysis.<br>
 
-In my role as an **AI Network Engineer**, these skills provide a direct foundation for building intelligent network monitoring solutions including detecting traffic anomalies, parsing and analyzing system logs, classifying network behavior, and predicting hardware or infrastructure failures. Applying these techniques helps shift operations from reactive troubleshooting to proactive, automated decision-making while keeping models reliable and accountable in production environments.<br>
+The practical experience gained across these projects has prepared me to address complex business and infrastructure challenges through data-driven approaches. This includes applying classification techniques to fraud detection and cybersecurity, dimensionality reduction to high-dimensional data analysis, neural networks to predictive analytics, and Natural Language Processing (NLP) to automated text processing and feedback analysis.<br>
+
+In my role as an **AI Network Engineer**, these skills provide a strong foundation for developing intelligent network monitoring solutions, including detecting network traffic anomalies, parsing and analyzing system logs, classifying network behavior, and predicting potential hardware and infrastructure failures. Applying these techniques can help transition network operations from reactive troubleshooting to proactive monitoring, predictive maintenance, and intelligent automation while emphasizing model reliability, scalability, transparency, and accountability in production environments.<br>
 
 
 ## AI Usage Statement<br>
