@@ -2,7 +2,7 @@
 Applied AI Solutions for Business and Technology – Hands-On ML, Deep Learning & NLP Portfolio<br>
 # Applied AI Solutions for Business and Technology<br>
 
-**Praveen Reddy Mekala**<br>
+## **Praveen Reddy Mekala**<br>
 
 ## Reflection<br>
 Throughout this course, I gained practical experience in machine learning and artificial intelligence through seven hands-on projects.<br>
