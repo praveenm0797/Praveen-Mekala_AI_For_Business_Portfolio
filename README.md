@@ -1,6 +1,6 @@
 # Praveen-Mekala_AI_For_Business_Portfolio
 Applied AI Solutions for Business and Technology – Hands-On ML, Deep Learning & NLP Portfolio<br>
-## Applied AI Solutions for Business and Technology<br>
+## **Applied AI Solutions for Business and Technology**<br>
 
 ## **Praveen Reddy Mekala**<br>
 
